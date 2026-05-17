@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F1117">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="32dp">
+
+        <!-- EN-TÊTE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:id="@+id/tv_question_number"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Q 1 / 30"
+                android:textSize="13sp"
+                android:textColor="#64748B"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.08"/>
+
+            <TextView
+                android:id="@+id/tv_timer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="30s"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#F59E0B"
+                android:background="@drawable/timer_bg"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"/>
+        </LinearLayout>
+
+        <!-- PROGRESS BAR -->
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="5dp"
+            android:layout_marginBottom="20dp"
+            android:progressTint="#6366F1"
+            android:progressBackgroundTint="#1E2030"
+            android:max="30"
+            android:indeterminate="false"/>
+
+        <!-- IMAGE (cachée par défaut) -->
+        <ImageView
+            android:id="@+id/iv_question_image"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:layout_marginBottom="14dp"
+            android:scaleType="centerInside"
+            android:background="#161B2E"
+            android:visibility="gone"
+            android:contentDescription="Image question"/>
+
+        <!-- QUESTION -->
+        <TextView
+            android:id="@+id/tv_question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chargement..."
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#F1F5F9"
+            android:lineSpacingMultiplier="1.5"
+            android:padding="18dp"
+            android:background="@drawable/question_card_bg"
+            android:layout_marginBottom="22dp"/>
+
+        <!-- ── CHOIX A — backgroundTint="@null" pour que setBackgroundColor() marche ── -->
+        <Button
+            android:id="@+id/btn_choice_a"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="54dp"
+            android:text="A.  ..."
+            android:textSize="14sp"
+            android:textColor="#CBD5E1"
+            android:backgroundTint="@null"
+            android:background="@drawable/choice_default"
+            android:layout_marginBottom="10dp"
+            android:stateListAnimator="@null"
+            android:gravity="center_vertical|start"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"/>
+
+        <!-- ── CHOIX B ── -->
+        <Button
+            android:id="@+id/btn_choice_b"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="54dp"
+            android:text="B.  ..."
+            android:textSize="14sp"
+            android:textColor="#CBD5E1"
+            android:backgroundTint="@null"
+            android:background="@drawable/choice_default"
+            android:layout_marginBottom="10dp"
+            android:stateListAnimator="@null"
+            android:gravity="center_vertical|start"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"/>
+
+        <!-- ── CHOIX C ── -->
+        <Button
+            android:id="@+id/btn_choice_c"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="54dp"
+            android:text="C.  ..."
+            android:textSize="14sp"
+            android:textColor="#CBD5E1"
+            android:backgroundTint="@null"
+            android:background="@drawable/choice_default"
+            android:layout_marginBottom="10dp"
+            android:stateListAnimator="@null"
+            android:gravity="center_vertical|start"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"/>
+
+        <!-- ── CHOIX D ── -->
+        <Button
+            android:id="@+id/btn_choice_d"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="54dp"
+            android:text="D.  ..."
+            android:textSize="14sp"
+            android:textColor="#CBD5E1"
+            android:backgroundTint="@null"
+            android:background="@drawable/choice_default"
+            android:layout_marginBottom="20dp"
+            android:stateListAnimator="@null"
+            android:gravity="center_vertical|start"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"/>
+
+        <!-- CARD EXPLICATION -->
+        <LinearLayout
+            android:id="@+id/card_explanation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/explanation_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="18dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tv_result_emoji"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✅  Bonne réponse !"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#34D399"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tv_explanation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Explication..."
+                android:textSize="13sp"
+                android:textColor="#94A3B8"
+                android:lineSpacingMultiplier="1.5"/>
+        </LinearLayout>
+
+        <!-- CAMÉRA (invisible) -->
+        <androidx.camera.view.PreviewView
+            android:id="@+id/preview_view"
+            android:layout_width="1dp"
+            android:layout_height="1dp"/>
+
+        <!-- BOUTON VALIDER -->
+        <Button
+            android:id="@+id/btn_next"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Valider ma réponse"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6366F1"
+            android:stateListAnimator="@null"/>
+
+    </LinearLayout>
+</ScrollView>

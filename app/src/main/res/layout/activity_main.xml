@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="28dp"
+        android:paddingTop="48dp">
+
+        <!-- Badge surveillance -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="● Surveillance active"
+            android:textColor="#0F6E56"
+            android:textSize="12sp"
+            android:background="@drawable/bg_badge_live"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="6dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- GIF cercle -->
+        <ImageView
+            android:id="@+id/gif_welcome"
+            android:layout_width="170dp"
+            android:layout_height="170dp"
+            android:scaleType="centerInside"
+            android:padding="16dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Titre -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="QUIZ ARENA"
+            android:textColor="#1A2D4A"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.06"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:layout_marginBottom="6dp"/>
+
+        <!-- Sous-titre -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Testez vos compétences en temps réel"
+            android:textColor="#64748B"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:layout_marginBottom="22dp"/>
+
+        <!-- Stats -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="22dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_stat_card"
+                android:padding="12dp"
+                android:layout_marginEnd="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="30" android:textColor="#378ADD" android:textSize="20sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Questions" android:textColor="#94A3B8" android:textSize="11sp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_stat_card"
+                android:padding="12dp"
+                android:layout_marginEnd="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="30s" android:textColor="#378ADD" android:textSize="20sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Par question" android:textColor="#94A3B8" android:textSize="11sp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_stat_card"
+                android:padding="12dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="IA" android:textColor="#378ADD" android:textSize="20sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Surveillance" android:textColor="#94A3B8" android:textSize="11sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Alerte fraude -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_alert_fraud"
+            android:padding="12dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🔒" android:textSize="16sp" android:layout_marginEnd="10dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Ne tentez pas de tricher — vous êtes sous surveillance IA permanente."
+                android:textColor="#B91C1C" android:textSize="12sp"
+                android:textStyle="italic" android:lineSpacingMultiplier="1.4"/>
+        </LinearLayout>
+
+        <!-- Bouton connexion -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_login"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/btn_primary"
+            android:text="Se connecter"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="11dp"/>
+
+        <!-- Bouton inscription -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_register"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/btn_secondary"
+            android:text="Créer un compte"
+            android:textAllCaps="false"
+            android:textColor="#475569"
+            android:textSize="16sp"
+            android:layout_marginBottom="22dp"/>
+
+        <!-- Séparateur -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="─── administration ───"
+            android:textColor="#CBD5E1"
+            android:textSize="11sp"
+            android:gravity="center"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Bouton Admin -->
+        <LinearLayout
+            android:id="@+id/btn_admin"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_btn_admin"
+            android:clickable="true"
+            android:focusable="true">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="⚙️  Admin Fraude"
+                android:textSize="12sp" android:textColor="#94A3B8"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

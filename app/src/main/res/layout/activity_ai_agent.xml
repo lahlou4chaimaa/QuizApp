@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8FAFC"> <!-- Fond gris très clair -->
+
+    <!-- Haut décoratif (Style Login) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.4"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🤖"
+            android:textSize="48sp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Assistant IA"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1E293B"
+            android:fontFamily="sans-serif-medium"/>
+    </LinearLayout>
+
+    <!-- Zone de Chat et Input (Style Formulaire Blanc) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:background="@drawable/bg_form_light"
+        android:padding="20dp"
+        android:elevation="8dp">
+
+        <!-- Zone de conversation scrollable -->
+        <ScrollView
+            android:id="@+id/scroll_view"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="16dp"
+            android:fadeScrollbars="true">
+
+            <TextView
+                android:id="@+id/tv_response"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:background="#FFFFFF"
+                android:textColor="#475569"
+                android:textSize="15sp"
+                android:lineSpacingExtra="8dp"
+                android:textIsSelectable="true"
+                android:fontFamily="sans-serif"
+                android:text="Pose-moi tes questions sur le développement ou les réseaux !" />
+        </ScrollView>
+
+        <!-- Séparateur discret -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#F1F5F9"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Label Input -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TA QUESTION"
+            android:textSize="10sp"
+            android:textColor="#94A3B8"
+            android:letterSpacing="0.1"
+            android:fontFamily="sans-serif-black"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Champ de saisie -->
+        <EditText
+            android:id="@+id/et_question"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Comment marche Neo4j ?"
+            android:inputType="text"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@drawable/input_light_bg"
+            android:textSize="15sp"
+            android:textColor="#1E293B"
+            android:textColorHint="#CBD5E1"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Boutons d'action -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_send"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:text="Envoyer"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#4F46E5"
+                android:textAllCaps="false"
+                app:cornerRadius="12dp"
+                android:layout_marginEnd="6dp"
+                android:stateListAnimator="@null"/>
+
+            <Button
+                android:id="@+id/btn_start_quiz"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:text="Lancer Quiz"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#4F46E5"
+                android:backgroundTint="#EEF2FF"
+                android:textAllCaps="false"
+                app:cornerRadius="12dp"
+                android:layout_marginStart="6dp"
+                android:stateListAnimator="@null"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
